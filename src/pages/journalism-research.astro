@@ -1,25 +1,34 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ContactCTA from '../components/ContactCTA.astro';
 import Hero from '../components/Hero.astro';
 import Icon from '../components/Icon.astro';
 import Pill from '../components/Pill.astro';
 
-const pageTitle = 'Journalism, International Cooperation & Research | Ruth Lara Reyes, PhD';
+const pageTitle = 'Research & Editorial Collaboration in International Cooperation | Ruth Lara Reyes, PhD';
 const pageDescription =
-	'Freelance journalist, editorial writer, and researcher with a PhD in International Cooperation based in Florence, Italy. Available for international reporting, published stories, policy briefs, and qualitative research in English, Italian, and Spanish.';
+	'Researcher with a PhD in International Cooperation and background in journalism, based in Italy. Available for qualitative research, policy briefs, and editorial projects on international migration, migrant entrepreneurship, migrant associations, and the third sector in English, Italian, and Spanish.';
 
 const schema = {
 	'@context': 'https://schema.org',
 	'@type': 'Person',
 	name: 'Ruth Lara Reyes',
 	honorificSuffix: 'PhD',
-	jobTitle: 'Freelance Journalist & International Cooperation Researcher',
+	jobTitle: 'Researcher in International Cooperation & Editorial Collaborator',
 	description: pageDescription,
 	knowsLanguage: ['English', 'Italian', 'Spanish'],
+	knowsAbout: [
+		'International Cooperation',
+		'International Migration',
+		'Migrant Entrepreneurship',
+		'Migrant Associations',
+		'Third Sector and Civil Society',
+		'Qualitative Research',
+		'Policy Briefs',
+		'Europe–Latin America Relations',
+	],
+	areaServed: ['Italy', 'Europe', 'Latin America'],
 	address: {
 		'@type': 'PostalAddress',
-		addressLocality: 'Florence',
 		addressCountry: 'IT',
 	},
 };
@@ -31,82 +40,118 @@ const schema = {
 	<div class="stack gap-20">
 		<div class="wrapper stack gap-8">
 			<Hero
-				title="Journalism & International Cooperation Research"
-				tagline="Cross-border stories and qualitative research in English, Italian, and Spanish — grounded in a PhD in International Cooperation and international journalism experience."
+				title="Research & Editorial Collaboration"
+				tagline="Based in Italy, I collaborate with universities, NGOs, foundations, and publications on qualitative research, policy writing, and editorial projects in English, Italian, and Spanish."
 				align="start"
 			>
 				<div class="roles">
-					<Pill><Icon icon="pencil-line" size="1.33em" /> Freelance Journalism &amp; Stories</Pill>
 					<Pill><Icon icon="strategy" size="1.33em" /> International Cooperation Research</Pill>
-					<Pill><Icon icon="microphone-stage" size="1.33em" /> Policy Briefs &amp; Field Reporting</Pill>
+					<Pill><Icon icon="pencil-line" size="1.33em" /> Policy &amp; Editorial Writing</Pill>
+					<Pill><Icon icon="microphone-stage" size="1.33em" /> Qualitative Interviews &amp; Analysis</Pill>
 				</div>
 			</Hero>
 		</div>
 
 		<main class="wrapper stack gap-15">
 			<section class="section-grid">
-				<h2 class="section-title">Editorial &amp; Research Services</h2>
+				<h2 class="section-title">Areas of Collaboration</h2>
 				<div class="content stack gap-6">
 					<div class="service-card">
-						<h3>1. International Cooperation, Migration &amp; Development Research</h3>
-						<p>
-							Qualitative research design, stakeholder interviews, literature reviews, and field
-							assessments backed by a <strong>PhD in International Cooperation</strong>. Available for
-							NGOs, international organizations, European project consortia, universities, and
-							foundations.
+						<h3>International Cooperation &amp; Migration Research</h3>
+						<p class="audience">
+							For universities, NGOs, international organisations, foundations, and research
+							consortia.
 						</p>
+						<ul>
+							<li>Qualitative research design, literature reviews, and contextual analysis.</li>
+							<li>Stakeholder interviews and focus groups in English, Italian, and Spanish.</li>
+							<li>Research on international migration, migrant entrepreneurship, and migrant associations.</li>
+							<li>Studies on civil society, third-sector organisations, and transnational networks.</li>
+							<li>Policy briefs, project reports, and institutional publications.</li>
+						</ul>
 					</div>
 
 					<div class="service-card">
-						<h3>2. Freelance Journalism &amp; Cross-Border Stories</h3>
-						<p>
-							In-depth articles, interviews, and human-interest reporting written natively in
-							<strong>Spanish</strong> and fluently in <strong>English</strong> and
-							<strong>Italian</strong>. Covering international cooperation, migration, diaspora
-							communities, education, and European–Latin American perspectives from Italy.
+						<h3>Editorial Writing &amp; Reporting</h3>
+						<p class="audience">
+							For journals, magazines, digital publications, and institutional outlets seeking
+							in-depth perspectives from Italy.
 						</p>
+						<ul>
+							<li>Feature articles, essays, and analytical reporting on social and migration issues.</li>
+							<li>Interviews and human-interest profiles grounded in field context.</li>
+							<li>European–Latin American perspectives and cross-border stories.</li>
+							<li>Background research, source identification, and contextual verification.</li>
+						</ul>
 					</div>
 
 					<div class="service-card">
-						<h3>3. Policy Briefs, Project Reports &amp; Institutional Publications</h3>
-						<p>
-							Translating complex research findings, cooperation programs, and multi-stakeholder
-							initiatives into clear, publication-ready policy briefs, white papers, and executive
-							reports for public bodies, cultural institutions, and non-profits.
+						<h3>Trilingual Field &amp; Research Support in Italy</h3>
+						<p class="audience">
+							For international research teams, documentary projects, and institutions conducting
+							work in Italy.
 						</p>
-					</div>
-
-					<div class="service-card">
-						<h3>4. Field Fixing, Bilingual Interviewing &amp; Fact-Checking in Italy</h3>
-						<p>
-							On-the-ground research and editorial support in Florence and across Italy for
-							international newsrooms, documentary teams, and academic researchers—including source
-							identification, trilingual interviewing, and contextual verification.
-						</p>
+						<ul>
+							<li>Trilingual interviewing and transcription (Spanish, Italian, and English).</li>
+							<li>Outreach and coordination with third-sector and community organisations.</li>
+							<li>Local contextual analysis and documentation review.</li>
+						</ul>
 					</div>
 				</div>
 			</section>
 
 			<section class="section-grid">
-				<h2 class="section-title">Academic &amp; Editorial Credentials</h2>
+				<h2 class="section-title">Academic &amp; Professional Background</h2>
 				<div class="content stack gap-4">
 					<p>
-						My work bridges <strong>academic research in international cooperation</strong>,
-						<strong>journalistic storytelling</strong>, and <strong>university lecturing in Ecuador</strong>—enabling
-						organizations and media outlets to produce rigorous, accessible, and culturally grounded
-						content across languages.
+						<strong>Ruth Lara Reyes, PhD</strong> is a researcher based in Italy holding a
+						<strong>PhD in International Cooperation</strong>, with prior professional experience
+						as a journalist and university lecturer in Ecuador. Her work focuses on
+						<strong>international migration, migrant entrepreneurship, migrant associations, and the third sector</strong>,
+						combining academic methodology with clear, structured writing in
+						<strong>Spanish</strong> (native), <strong>English</strong>, and <strong>Italian</strong>.
 					</p>
-					<ul class="highlights">
-						<li><strong>PhD in International Cooperation</strong> — specialized in cross-border social dynamics, development, and institutional communication.</li>
-						<li><strong>Published Journalist &amp; Editorial Writer</strong> — experienced in investigative reporting, interviews, and international features across Europe and Latin America.</li>
-						<li><strong>Former University Lecturer</strong> — teaching communication, media analysis, and research methodology.</li>
-						<li><strong>Trilingual Execution</strong> — full research, interviewing, and publication in <strong>English, Italian, and Spanish</strong> from Florence, Italy.</li>
-					</ul>
+				</div>
+			</section>
+
+			<section class="section-grid">
+				<h2 class="section-title">Frequently Asked Questions</h2>
+				<div class="content stack gap-6">
+					<div>
+						<h3>What are your main areas of research expertise?</h3>
+						<p>
+							My research centers on international cooperation, international migration, migrant
+							entrepreneurship, migrant associations, third-sector organisations, and
+							Europe–Latin America transnational dynamics.
+						</p>
+					</div>
+					<div>
+						<h3>How can institutions or publications collaborate with you?</h3>
+						<p>
+							I am available for qualitative research projects, stakeholder interviews, policy
+							briefs, project evaluations, and selected editorial articles in English, Italian, and
+							Spanish.
+						</p>
+					</div>
 				</div>
 			</section>
 		</main>
 
-		<ContactCTA />
+		<aside class="assignment-cta">
+			<div class="wrapper cta-inner">
+				<div class="stack gap-2">
+					<h2>Research &amp; Editorial Inquiries</h2>
+					<p>
+						Available for research collaborations, policy writing, and selected editorial
+						projects in English, Italian, and Spanish.
+					</p>
+				</div>
+				<a href="mailto:YOUR-EMAIL@://domain.com" class="cta-button">
+					Get in Touch
+					<Icon icon="paper-plane-tilt" size="1.2em" />
+				</a>
+			</div>
+		</aside>
 	</div>
 </BaseLayout>
 
@@ -145,14 +190,64 @@ const schema = {
 	.service-card h3 {
 		font-size: var(--text-lg);
 		color: var(--gray-0);
-		margin-bottom: 0.5rem;
+		margin-bottom: 0.35rem;
 	}
 
-	.highlights {
+	.audience {
+		color: var(--gray-100);
+		font-weight: 500;
+		margin-bottom: 0.75rem;
+	}
+
+	.service-card ul {
 		display: flex;
 		flex-direction: column;
-		gap: 0.75rem;
+		gap: 0.45rem;
 		padding-left: 1.25rem;
+	}
+
+	.content h3 {
+		font-size: var(--text-lg);
+		color: var(--gray-0);
+		margin-bottom: 0.35rem;
+	}
+
+	.assignment-cta {
+		border-top: 1px solid var(--gray-800);
+		border-bottom: 1px solid var(--gray-800);
+		background-color: var(--gray-999_40);
+		padding: 4rem 0;
+	}
+
+	.cta-inner {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		gap: 2rem;
+	}
+
+	.cta-inner h2 {
+		font-size: var(--text-2xl);
+		color: var(--gray-0);
+	}
+
+	.cta-button {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.6rem;
+		padding: 0.85rem 1.75rem;
+		border-radius: 999rem;
+		background: var(--gradient-accent-orange);
+		color: var(--accent-text-over);
+		font-weight: 600;
+		text-decoration: none;
+		box-shadow: var(--shadow-md);
+		transition: transform 0.2s ease;
+	}
+
+	.cta-button:hover {
+		transform: translateY(-2px);
 	}
 
 	@media (min-width: 50em) {
@@ -163,6 +258,12 @@ const schema = {
 
 		.section-title {
 			font-size: var(--text-2xl);
+		}
+
+		.cta-inner {
+			flex-direction: row;
+			justify-content: space-between;
+			text-align: left;
 		}
 	}
 </style>
