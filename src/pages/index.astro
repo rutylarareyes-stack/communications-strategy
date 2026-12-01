@@ -261,62 +261,45 @@ const pageFaqs = [
     <ContactCTA />
   </div>
 </BaseLayout>
-<style>
-  .method-steps {
-    list-style: none;
-    padding: 0;
-    margin: 0.5rem 0 0;
-    display: grid;
-    gap: 1.25rem;
-  }
-
-  .method-card {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
-    padding: 1.5rem;
-    border: 1px solid var(--gray-800);
-    border-radius: 1rem;
-    background: var(--gradient-subtle);
-    box-shadow: var(--shadow-sm);
-  }
-
-  .step-num {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.25rem;
-    height: 2.25rem;
-    border-radius: 999rem;
-    font-family: var(--font-brand);
-    font-size: var(--text-sm);
-    font-weight: 700;
-    color: var(--accent-text-over);
-    background: var(--accent-regular);
-  }
-
-  .method-card h3 {
-    font-size: var(--text-lg);
-    color: var(--gray-0);
-    margin: 0;
-  }
-
-  .method-card p {
-    font-size: var(--text-sm);
-    line-height: 1.6;
-    color: var(--gray-300);
-    margin: 0;
-  }
-
-  @media (min-width: 50em) {
-    .method-steps {
-      grid-template-columns: repeat(5, 1fr);
-      gap: 1rem;
-    }
-
-    .method-card {
-      padding: 1.25rem;
-    }
-  }
-</style>
+      <section class="stack gap-4">
+        <h2>How I Work: A Research-Led Approach, Not a One-Size-Fits-All Formula</h2>
+        <p>
+          Every business has a distinct story, context, and challenge. I combine structured research,
+          journalistic curiosity, and strategic thinking to uncover what sets your business apart—and
+          turn those insights into practical communication.
+        </p>
+        <div class="proof-grid">
+          <div class="proof-card">
+            <h3>01 · Understand</h3>
+            <p>Clarify your business model, goals, bottlenecks, and commercial priorities.</p>
+          </div>
+          <div class="proof-card">
+            <h3>02 · Investigate</h3>
+            <p>
+              Research your audience, market, and competitors—asking sharper questions and challenging
+              assumptions to look beyond the obvious.
+            </p>
+          </div>
+          <div class="proof-card">
+            <h3>03 · Connect the Dots</h3>
+            <p>
+              Synthesize the findings to identify positioning opportunities and define what genuinely
+              differentiates you.
+            </p>
+          </div>
+          <div class="proof-card">
+            <h3>04 · Strategise</h3>
+            <p>
+              Translate insights into clear core messages, channel priorities, and a realistic
+              communication plan.
+            </p>
+          </div>
+          <div class="proof-card" style="grid-column: 1 / -1;">
+            <h3>05 · Deliver &amp; Refine</h3>
+            <p>
+              Put the strategy into practice through implementation, content creation, or team
+              training—then monitor results and refine as we learn what works.
+            </p>
+          </div>
+        </div>
+      </section>
