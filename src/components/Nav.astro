@@ -14,19 +14,19 @@ const navMenus: Record<'en' | 'it' | 'es', { label: string; href: string }[]> = 
 		{ label: 'Home', href: '/' },
 		{ label: 'Work', href: '/work/' },
 		{ label: 'About', href: '/about/' },
-        { label: 'Journalism & Research', href: '/journalism-research/' }
+		{ label: 'Journalism & Research', href: '/journalism-research/' },
 	],
 	it: [
 		{ label: 'Home', href: '/it/' },
 		{ label: 'Casi Studio', href: '/it/work/' },
 		{ label: 'Chi Sono', href: '/it/about/' },
-        { label: 'Giornalismo e Ricerca', href: '/it/giornalismo-ricerca/' }
+		{ label: 'Giornalismo e Ricerca', href: '/it/giornalismo-ricerca/' },
 	],
 	es: [
 		{ label: 'Inicio', href: '/es/' },
 		{ label: 'Casos de Éxito', href: '/es/work/' },
 		{ label: 'Sobre Mí', href: '/es/about/' },
-        { label: 'Periodismo e Investigación', href: '/es/periodismo-investigacion/' }
+		{ label: 'Periodismo e Investigación', href: '/es/periodismo-investigacion/' },
 	],
 };
 
@@ -34,11 +34,6 @@ const textLinks = navMenus[lang];
 const homeHref = lang === 'en' ? '/' : `/${lang}/`;
 
 const pathname = Astro.url.pathname.replace(import.meta.env.BASE_URL, '');
-const normalizedPath = pathname.startsWith('/') ? pathname : `/${pathname}`;
-const cleanPath = normalizedPath.replace(/^\/(it|es)(?=\/|$)/, '') || '/';
-
-const langLinks: { code: 'en' | 'it' | 'es'; label: string; href: string }[] = [
-	const pathname = Astro.url.pathname.replace(import.meta.env.BASE_URL, '');
 const normalizedPath = pathname.startsWith('/') ? pathname : `/${pathname}`;
 const cleanPath = normalizedPath.replace(/^\/(it|es)(?=\/|$)/, '') || '/';
 const cleanKey = cleanPath.replace(/\/$/, '') || '/';
@@ -74,8 +69,12 @@ const langLinks: { code: 'en' | 'it' | 'es'; label: string; href: string }[] = m
 			{ code: 'it', label: 'IT', href: `/it${cleanPath === '/' ? '/' : cleanPath}` },
 			{ code: 'es', label: 'ES', href: `/es${cleanPath === '/' ? '/' : cleanPath}` },
 		];
+
+/** Icon links to social media */
+const iconLinks: { label: string; href: string; icon: keyof typeof iconPaths }[] = [
+	{
 		label: 'LinkedIn',
-		href: 'https://www.linkedin.com/in/ruth-lara-marketing-and-communications/',
+		href: 'https://linkedin.com',
 		icon: 'linkedin-logo',
 	},
 ];
@@ -420,35 +419,3 @@ const isCurrentPage = (href: string) => {
 
 		.link[aria-current='page'] {
 			color: var(--accent-text-over);
-			background-color: var(--accent-regular);
-		}
-
-		.menu-footer {
-			--icon-padding: 0.375rem;
-
-			justify-self: flex-end;
-			align-items: center;
-			padding: 0;
-			background-color: transparent;
-			box-shadow: none;
-		}
-
-		.socials {
-			display: none;
-		}
-	}
-
-	@media (min-width: 60em) {
-		.socials {
-			display: flex;
-			justify-content: flex-end;
-			gap: 0;
-		}
-	}
-	@media (forced-colors: active) {
-		.link[aria-current='page'],
-		.lang-link[aria-current='true'] {
-			color: SelectedItem;
-		}
-	}
-</style>
