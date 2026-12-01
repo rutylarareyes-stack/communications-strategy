@@ -38,14 +38,42 @@ const normalizedPath = pathname.startsWith('/') ? pathname : `/${pathname}`;
 const cleanPath = normalizedPath.replace(/^\/(it|es)(?=\/|$)/, '') || '/';
 
 const langLinks: { code: 'en' | 'it' | 'es'; label: string; href: string }[] = [
-	{ code: 'en', label: 'EN', href: cleanPath },
-	{ code: 'it', label: 'IT', href: `/it${cleanPath === '/' ? '/' : cleanPath}` },
-	{ code: 'es', label: 'ES', href: `/es${cleanPath === '/' ? '/' : cleanPath}` },
-];
+	const pathname = Astro.url.pathname.replace(import.meta.env.BASE_URL, '');
+const normalizedPath = pathname.startsWith('/') ? pathname : `/${pathname}`;
+const cleanPath = normalizedPath.replace(/^\/(it|es)(?=\/|$)/, '') || '/';
+const cleanKey = cleanPath.replace(/\/$/, '') || '/';
 
-/** Icon links to social media */
-const iconLinks: { label: string; href: string; icon: keyof typeof iconPaths }[] = [
-	{
+const translatedRoutes: Record<string, { en: string; it: string; es: string }> = {
+	'/journalism-research': {
+		en: '/journalism-research/',
+		it: '/it/giornalismo-ricerca/',
+		es: '/es/periodismo-investigacion/',
+	},
+	'/giornalismo-ricerca': {
+		en: '/journalism-research/',
+		it: '/it/giornalismo-ricerca/',
+		es: '/es/periodismo-investigacion/',
+	},
+	'/periodismo-investigacion': {
+		en: '/journalism-research/',
+		it: '/it/giornalismo-ricerca/',
+		es: '/es/periodismo-investigacion/',
+	},
+};
+
+const mappedRoute = translatedRoutes[cleanKey];
+
+const langLinks: { code: 'en' | 'it' | 'es'; label: string; href: string }[] = mappedRoute
+	? [
+			{ code: 'en', label: 'EN', href: mappedRoute.en },
+			{ code: 'it', label: 'IT', href: mappedRoute.it },
+			{ code: 'es', label: 'ES', href: mappedRoute.es },
+		]
+	: [
+			{ code: 'en', label: 'EN', href: cleanPath },
+			{ code: 'it', label: 'IT', href: `/it${cleanPath === '/' ? '/' : cleanPath}` },
+			{ code: 'es', label: 'ES', href: `/es${cleanPath === '/' ? '/' : cleanPath}` },
+		];
 		label: 'LinkedIn',
 		href: 'https://www.linkedin.com/in/ruth-lara-marketing-and-communications/',
 		icon: 'linkedin-logo',
