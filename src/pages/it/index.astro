@@ -54,7 +54,7 @@ const pageFaqs = [
 
           <div class="hero-actions">
             <CallToAction href={bookingUrl}>
-              Prenota una sessione gratuita di 45 minuti
+              Prenota una sessione gratuita (45 min)
               <Icon icon="arrow-right" size="1.2em" />
             </CallToAction>
             <p>
@@ -268,7 +268,24 @@ const pageFaqs = [
 		font-size: var(--text-sm);
 		color: var(--gray-400);
 	}
+.hero-grid,
+	.hero-actions {
+		min-width: 0;
+		max-width: 100%;
+	}
 
+	.hero-actions :global(a) {
+		max-width: 100%;
+		white-space: normal;
+		text-align: center;
+	}
+
+	@media (max-width: 30em) {
+		.hero-grid :global(h1) {
+			font-size: clamp(2rem, 9vw, 2.75rem);
+			overflow-wrap: break-word;
+		}
+	}
 	.hero-grid img {
 		aspect-ratio: 5 / 4;
 		object-fit: cover;
