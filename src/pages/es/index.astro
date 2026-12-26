@@ -55,11 +55,11 @@ const pageFaqs = [
 
           <div class="hero-actions">
             <CallToAction href={bookingUrl}>
-              Reserva una Sesión Estratégica de 45 Minutos
+              Reserva tu sesión estratégica (45 min)
               <Icon icon="arrow-right" size="1.2em" />
             </CallToAction>
             <p>
-              <a href="#how-i-work">Descubre cómo trabajo &darr;</a> &middot; Florencia, Italia y Todo el Mundo &middot; ES / IT / EN
+              <a href="#how-i-work">Descubre cómo trabajo &darr;</a> &middot; Florencia, Italia y todo el mundo &middot; ES / IT / EN
             </p>
           </div>
         </Hero>
@@ -79,7 +79,52 @@ const pageFaqs = [
           <a href="https://donnemente.it" target="_blank" rel="noopener noreferrer" class="media-item">DonneMente</a>
         </div>
       </aside>
+<section class="challenges-section" aria-labelledby="challenges-heading">
+        <header class="section-header">
+          <h3 id="challenges-heading">¿Te identificas con alguno de estos retos?</h3>
+          <p>
+            Estas son algunas situaciones en las que una consultoría de comunicación estratégica puede ayudar a pymes y profesionales a mejorar su visibilidad y alcanzar sus objetivos.
+          </p>
+        </header>
 
+        <div class="challenges-grid">
+          <div class="challenge-card">
+            <div class="challenge-icon">
+              <Icon icon="strategy" color="var(--accent-regular)" size="1.75rem" gradient />
+            </div>
+            <p>
+              <strong>Las personas no entienden qué diferencia a tu negocio.</strong> Tienes experiencia y servicios de gran valor, pero tu mensaje no comunica con claridad lo que ofreces ni por qué un cliente potencial debería elegirte.
+            </p>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-icon">
+              <Icon icon="pencil-line" color="var(--accent-regular)" size="1.75rem" gradient />
+            </div>
+            <p>
+              <strong>Comunicas, pero sin un plan definido.</strong> Publicas contenidos y dedicas tiempo al marketing, pero las acciones en distintos canales no siguen una estrategia común ni apuntan a objetivos claros.
+            </p>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-icon">
+              <Icon icon="rocket-launch" color="var(--accent-regular)" size="1.75rem" gradient />
+            </div>
+            <p>
+              <strong>Tu negocio ha evolucionado, pero tu comunicación se quedó atrás.</strong> Nuevos servicios, nuevos clientes o prioridades distintas exigen actualizar tu posicionamiento, tus mensajes clave y tu presencia digital.
+            </p>
+          </div>
+
+          <div class="challenge-card">
+            <div class="challenge-icon">
+              <Icon icon="trophy" color="var(--accent-regular)" size="1.75rem" gradient />
+            </div>
+            <p>
+              <strong>Inviertes tiempo y presupuesto en marketing sin saber qué funciona.</strong> Necesitas identificar qué acciones aportan valor real, dónde están las brechas y qué decisiones priorizar ahora.
+            </p>
+          </div>
+        </div>
+      </section>
       <div id="how-i-work">
         <Skills />
       </div>
@@ -124,7 +169,7 @@ const pageFaqs = [
 
         <div>
           <CallToAction href="/es/work/">
-            Ver Todos los Casos de Estudio
+            Ver todos los casos de estudio
             <Icon icon="arrow-right" size="1.2em" />
           </CallToAction>
         </div>
@@ -132,7 +177,7 @@ const pageFaqs = [
 
       <section class="stack gap-8" aria-labelledby="reviews-heading">
         <header class="stack gap-2">
-          <h2 id="reviews-heading">Lo que Dicen Clientes y Líderes de Marketing</h2>
+          <h2 id="reviews-heading">Lo que dicen clientes y líderes de Marketing</h2>
           <p>Testimonios de directivos internacionales y profesionales independientes.</p>
         </header>
 
@@ -185,3 +230,272 @@ const pageFaqs = [
     <ContactCTA />
   </div>
 </BaseLayout>
+.hero-grid {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 2rem;
+	}
+
+	.roles-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		justify-content: center;
+	}
+
+	.hero-actions {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.75rem;
+		margin-top: 1rem;
+		text-align: center;
+	}
+
+	.hero-actions p {
+		font-size: var(--text-sm);
+		color: var(--gray-400);
+	}
+
+	.hero-grid,
+	.hero-actions {
+		min-width: 0;
+		max-width: 100%;
+	}
+
+	.hero-actions :global(a) {
+		max-width: 100%;
+		white-space: normal;
+		text-align: center;
+	}
+
+	@media (max-width: 30em) {
+		.hero-grid :global(h1) {
+			font-size: clamp(2rem, 9vw, 2.75rem);
+			overflow-wrap: break-word;
+		}
+	}
+
+	.hero-grid img {
+		aspect-ratio: 5 / 4;
+		object-fit: cover;
+		object-position: top;
+		border-radius: 1.5rem;
+		box-shadow: var(--shadow-md);
+	}
+
+	@media (min-width: 50em) {
+		.hero-grid {
+			display: grid;
+			grid-template-columns: 6fr 4fr;
+			padding-inline: 2.5rem;
+			gap: 3.75rem;
+		}
+
+		.roles-row {
+			justify-content: flex-start;
+		}
+
+		.hero-actions {
+			align-items: flex-start;
+			text-align: left;
+		}
+
+		.hero-grid img {
+			aspect-ratio: 3 / 4;
+			border-radius: 4.5rem;
+			object-fit: cover;
+		}
+	}
+
+	.media-bar {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 1rem 2rem;
+		padding: 1rem 1.5rem;
+		border-top: 1px solid var(--gray-800);
+		border-bottom: 1px solid var(--gray-800);
+		background-color: var(--gray-999_40);
+		border-radius: 0.75rem;
+	}
+
+	.media-label {
+		font-size: var(--text-sm);
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--gray-400);
+		font-weight: 600;
+	}
+
+	.media-logos {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.5rem;
+		align-items: center;
+	}
+
+	.media-item {
+		font-family: var(--font-brand);
+		font-weight: 700;
+		font-size: var(--text-md);
+		color: var(--gray-200);
+		text-decoration: none;
+		transition: color var(--theme-transition);
+	}
+
+	.media-item:hover,
+	.media-item:focus {
+		color: var(--accent-regular);
+	}
+
+	.challenges-section {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+	}
+
+	.challenges-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+	}
+
+	@media (min-width: 50em) {
+		.challenges-grid {
+			grid-template-columns: repeat(4, 1fr);
+			gap: 1.5rem;
+		}
+	}
+
+	.challenge-card {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		padding: 1.5rem;
+		border: 1px solid var(--gray-800);
+		border-radius: 1rem;
+		background-color: var(--gray-999_40);
+		box-shadow: var(--shadow-sm);
+	}
+
+	.challenge-card p {
+		color: var(--gray-300);
+		line-height: 1.65;
+	}
+
+	.challenge-card strong {
+		color: var(--gray-0);
+	}
+
+	.proof-grid,
+	.reviews-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+	}
+
+	@media (min-width: 50em) {
+		.proof-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		.reviews-grid {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+
+	.proof-card,
+	.review-card,
+	.faq-card,
+	.story-teaser {
+		padding: 1.5rem;
+		border: 1px solid var(--gray-800);
+		border-radius: 1rem;
+		background-color: var(--gray-999_40);
+		box-shadow: var(--shadow-sm);
+	}
+
+	.challenges-section,
+	.challenges-grid,
+	.challenge-card,
+	.proof-card,
+	.review-card,
+	.faq-card,
+	.story-teaser {
+		min-width: 0;
+		max-width: 100%;
+		overflow-wrap: break-word;
+	}
+
+	.proof-card h3,
+	.faq-card h3,
+	.faq-card h4 {
+		margin-bottom: 0.5rem;
+		color: var(--gray-0);
+	}
+
+	.proof-card p,
+	.faq-card p,
+	.story-teaser p {
+		color: var(--gray-300);
+		line-height: 1.6;
+	}
+
+	.review-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 1.25rem;
+	}
+
+	.review-quote {
+		font-style: italic;
+		color: var(--gray-200);
+		line-height: 1.6;
+	}
+
+	.review-author {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
+		font-size: var(--text-sm);
+	}
+
+	.review-author strong {
+		color: var(--gray-0);
+	}
+
+	.review-author span {
+		color: var(--gray-400);
+	}
+
+	.story-teaser h2 {
+		margin-bottom: 0.75rem;
+	}
+
+	.story-teaser a {
+		color: var(--accent-regular);
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 0.25em;
+	}
+
+	.section-header {
+		max-width: 58ch;
+		margin-inline: auto;
+		text-align: center;
+	}
+
+	.section-header h2,
+	.section-header h3 {
+		margin-bottom: 0.5rem;
+	}
+
+	.section-header p {
+		color: var(--gray-300);
+		font-size: var(--text-md);
+	}
+</style>
